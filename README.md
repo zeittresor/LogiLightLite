@@ -4,6 +4,10 @@ Version: 0.3.5
 
 Small unofficial hobby utility for Logitech G203/G102 lighting. It was made to set the mouse lighting without keeping Logitech G HUB running.
 
+<img width="985" height="373" alt="logi_mouse1" src="https://github.com/user-attachments/assets/49592709-27d2-42b5-b00b-5488ecbf16a3" />
+
+<img width="521" height="645" alt="logi_mouse2" src="https://github.com/user-attachments/assets/50a8996b-ce58-4655-9653-bec892c7a60a" />
+
 ## Windows
 
 1. Install Python 3.10 or newer.
